@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+  <title id="title">Personal Finance Tracker</title>
+  <desc id="desc">Full-stack personal finance app built with Java 25, Spring Boot 4, MySQL and JavaScript.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#000000"/>
+      <stop offset="0.35" stop-color="#020814"/>
+      <stop offset="0.7" stop-color="#04122a"/>
+      <stop offset="1" stop-color="#07214a"/>
+    </linearGradient>
+    <radialGradient id="glowBlue" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#3498db" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#3498db" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowGreen" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8df2b5" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#8df2b5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glassShine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.07"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="logoBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d2a5c"/>
+      <stop offset="1" stop-color="#030a1a"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="12" stdDeviation="15" flood-color="#020814" flood-opacity="0.6"/>
+    </filter>
+    <!-- Logo mark (same as assets/logo.svg), 512x512 -->
+    <g id="logo">
+      <rect width="512" height="512" rx="120" fill="url(#logoBg)"/>
+      <rect x="4" y="4" width="504" height="504" rx="116" fill="none" stroke="#c4ddff" stroke-opacity="0.18" stroke-width="8"/>
+      <g transform="rotate(-90 256 256)" fill="none" stroke-width="52">
+        <circle cx="256" cy="256" r="138" stroke="#ffffff" stroke-opacity="0.08"/>
+        <circle cx="256" cy="256" r="138" stroke="#8df2b5" stroke-dasharray="600 267"/>
+        <circle cx="256" cy="256" r="138" stroke="#3498db" stroke-dasharray="219 648" stroke-dashoffset="-624"/>
+      </g>
+      <g fill="none" stroke="#eef4ff" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="190,306 234,262 266,290 320,232"/>
+        <polyline points="282,226 322,226 322,266"/>
+      </g>
+    </g>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="360" fill="url(#bg)"/>
+  <circle cx="1000" cy="120" r="320" fill="url(#glowBlue)"/>
+  <circle cx="120" cy="330" r="260" fill="url(#glowGreen)"/>
+
+  <g font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <!-- Left: logo + title block -->
+    <use href="#logo" transform="translate(80 48) scale(0.09375)"/>
+    <text x="142" y="78" font-size="13" font-weight="600" letter-spacing="3" fill="#8df2b5">FULL-STACK · REST API · DASHBOARD</text>
+    <text x="78" y="160" font-size="54" font-weight="700" fill="#eef4ff">Personal Finance</text>
+    <text x="78" y="218" font-size="54" font-weight="700" fill="#8df2b5">Tracker</text>
+    <text x="80" y="256" font-size="18" fill="#a9bedf">Log incomes and expenses, follow your balance in real time</text>
+    <text x="80" y="280" font-size="18" fill="#a9bedf">and see where your money goes each month.</text>
+
+    <!-- Tech chips -->
+    <g font-size="14" font-weight="600" fill="#dcecff">
+      <rect x="80" y="304" width="86" height="30" rx="15" fill="#ffffff" fill-opacity="0.08" stroke="#c4ddff" stroke-opacity="0.2"/>
+      <text x="123" y="324" text-anchor="middle">Java 25</text>
+      <rect x="176" y="304" width="132" height="30" rx="15" fill="#ffffff" fill-opacity="0.08" stroke="#c4ddff" stroke-opacity="0.2"/>
+      <text x="242" y="324" text-anchor="middle">Spring Boot 4</text>
+      <rect x="318" y="304" width="76" height="30" rx="15" fill="#ffffff" fill-opacity="0.08" stroke="#c4ddff" stroke-opacity="0.2"/>
+      <text x="356" y="324" text-anchor="middle">MySQL</text>
+      <rect x="404" y="304" width="106" height="30" rx="15" fill="#ffffff" fill-opacity="0.08" stroke="#c4ddff" stroke-opacity="0.2"/>
+      <text x="457" y="324" text-anchor="middle">JavaScript</text>
+      <rect x="520" y="304" width="90" height="30" rx="15" fill="#ffffff" fill-opacity="0.08" stroke="#c4ddff" stroke-opacity="0.2"/>
+      <text x="565" y="324" text-anchor="middle">Chart.js</text>
+    </g>
+
+    <!-- Right: glass card mimicking the app -->
+    <g filter="url(#shadow)">
+      <rect x="720" y="48" width="480" height="264" rx="18" fill="#080e1c" fill-opacity="0.68"/>
+    </g>
+    <rect x="720" y="48" width="480" height="264" rx="18" fill="url(#glassShine)" stroke="#c4ddff" stroke-opacity="0.2"/>
+
+    <text x="752" y="94" font-size="15" font-weight="600" fill="#d2e3ff">Saldo Atual</text>
+    <text x="752" y="138" font-size="36" font-weight="700" fill="#8df2b5">R$ 1.449,50</text>
+    <line x1="752" y1="162" x2="1168" y2="162" stroke="#c4ddff" stroke-opacity="0.15"/>
+
+    <!-- Transactions -->
+    <g font-size="15">
+      <circle cx="758" cy="191" r="4" fill="#2ecc71"/>
+      <text x="772" y="196" fill="#dcecff">Salário</text>
+      <text x="1010" y="196" text-anchor="end" font-weight="600" fill="#8df2b5">+ R$ 3.000,00</text>
+
+      <circle cx="758" cy="231" r="4" fill="#e74c3c"/>
+      <text x="772" y="236" fill="#dcecff">Aluguel</text>
+      <text x="1010" y="236" text-anchor="end" font-weight="600" fill="#e74c3c">− R$ 1.200,00</text>
+
+      <circle cx="758" cy="271" r="4" fill="#3498db"/>
+      <text x="772" y="276" fill="#dcecff">Alimentação</text>
+      <text x="1010" y="276" text-anchor="end" font-weight="600" fill="#e74c3c">− R$ 350,50</text>
+    </g>
+
+    <!-- Monthly expenses doughnut: Aluguel 77.4% / Alimentação 22.6% (circumference ≈ 289) -->
+    <g transform="rotate(-90 1110 232)" fill="none" stroke-width="16">
+      <circle cx="1110" cy="232" r="46" stroke="#e74c3c" stroke-dasharray="221 68"/>
+      <circle cx="1110" cy="232" r="46" stroke="#3498db" stroke-dasharray="62 227" stroke-dashoffset="-224"/>
+    </g>
+  </g>
+</svg>

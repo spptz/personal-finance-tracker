@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Personal Finance Tracker logo">
+  <defs>
+    <linearGradient id="logoBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d2a5c"/>
+      <stop offset="1" stop-color="#030a1a"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="120" fill="url(#logoBg)"/>
+  <rect x="4" y="4" width="504" height="504" rx="116" fill="none" stroke="#c4ddff" stroke-opacity="0.18" stroke-width="8"/>
+  <!-- Doughnut ring (circumference ≈ 867) -->
+  <g transform="rotate(-90 256 256)" fill="none" stroke-width="52">
+    <circle cx="256" cy="256" r="138" stroke="#ffffff" stroke-opacity="0.08"/>
+    <circle cx="256" cy="256" r="138" stroke="#8df2b5" stroke-dasharray="600 267"/>
+    <circle cx="256" cy="256" r="138" stroke="#3498db" stroke-dasharray="219 648" stroke-dashoffset="-624"/>
+  </g>
+  <!-- Upward trend arrow -->
+  <g fill="none" stroke="#eef4ff" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="190,306 234,262 266,290 320,232"/>
+    <polyline points="282,226 322,226 322,266"/>
+  </g>
+</svg>

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="Personal Finance Tracker: full-stack personal finance app">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#000000"/>
+      <stop offset="0.35" stop-color="#020814"/>
+      <stop offset="0.7" stop-color="#04122a"/>
+      <stop offset="1" stop-color="#07214a"/>
+    </linearGradient>
+    <radialGradient id="glowBlue" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#3498db" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#3498db" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowGreen" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8df2b5" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#8df2b5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glassShine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.07"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="logoBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d2a5c"/>
+      <stop offset="1" stop-color="#030a1a"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="16" stdDeviation="20" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+    <!-- Logo mark (same as assets/logo.svg), 512x512 -->
+    <g id="logo">
+      <rect width="512" height="512" rx="120" fill="url(#logoBg)"/>
+      <rect x="4" y="4" width="504" height="504" rx="116" fill="none" stroke="#c4ddff" stroke-opacity="0.18" stroke-width="8"/>
+      <g transform="rotate(-90 256 256)" fill="none" stroke-width="52">
+        <circle cx="256" cy="256" r="138" stroke="#ffffff" stroke-opacity="0.08"/>
+        <circle cx="256" cy="256" r="138" stroke="#8df2b5" stroke-dasharray="600 267"/>
+        <circle cx="256" cy="256" r="138" stroke="#3498db" stroke-dasharray="219 648" stroke-dashoffset="-624"/>
+      </g>
+      <g fill="none" stroke="#eef4ff" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="190,306 234,262 266,290 320,232"/>
+        <polyline points="282,226 322,226 322,266"/>
+      </g>
+    </g>
+  </defs>
+
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <circle cx="980" cy="300" r="420" fill="url(#glowBlue)"/>
+  <circle cx="100" cy="600" r="320" fill="url(#glowGreen)"/>
+
+  <g font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <!-- Left: brand -->
+    <use href="#logo" transform="translate(96 112) scale(0.171875)"/>
+    <text x="92" y="292" font-size="68" font-weight="700" fill="#eef4ff">Personal Finance</text>
+    <text x="92" y="368" font-size="68" font-weight="700" fill="#8df2b5">Tracker</text>
+    <text x="96" y="420" font-size="23" fill="#a9bedf">Full-stack app to track incomes, expenses</text>
+    <text x="96" y="452" font-size="23" fill="#a9bedf">and your balance in real time.</text>
+
+    <g font-size="16" font-weight="600" fill="#dcecff">
+      <rect x="96" y="490" width="94" height="36" rx="18" fill="#ffffff" fill-opacity="0.08" stroke="#c4ddff" stroke-opacity="0.2"/>
+      <text x="143" y="514" text-anchor="middle">Java 25</text>
+      <rect x="202" y="490" width="146" height="36" rx="18" fill="#ffffff" fill-opacity="0.08" stroke="#c4ddff" stroke-opacity="0.2"/>
+      <text x="275" y="514" text-anchor="middle">Spring Boot 4</text>
+      <rect x="360" y="490" width="86" height="36" rx="18" fill="#ffffff" fill-opacity="0.08" stroke="#c4ddff" stroke-opacity="0.2"/>
+      <text x="403" y="514" text-anchor="middle">MySQL</text>
+      <rect x="458" y="490" width="118" height="36" rx="18" fill="#ffffff" fill-opacity="0.08" stroke="#c4ddff" stroke-opacity="0.2"/>
+      <text x="517" y="514" text-anchor="middle">JavaScript</text>
+    </g>
+
+    <!-- Right: glass balance card -->
+    <g filter="url(#shadow)">
+      <rect x="740" y="160" width="444" height="320" rx="22" fill="#080e1c" fill-opacity="0.7"/>
+    </g>
+    <rect x="740" y="160" width="444" height="320" rx="22" fill="url(#glassShine)" stroke="#c4ddff" stroke-opacity="0.2"/>
+
+    <text x="776" y="212" font-size="18" font-weight="600" fill="#d2e3ff">Saldo Atual</text>
+    <text x="776" y="264" font-size="46" font-weight="700" fill="#8df2b5">R$ 1.449,50</text>
+    <line x1="776" y1="294" x2="1148" y2="294" stroke="#c4ddff" stroke-opacity="0.15"/>
+
+    <g font-size="17">
+      <circle cx="782" cy="333" r="5" fill="#2ecc71"/>
+      <text x="798" y="339" fill="#dcecff">Salário</text>
+      <circle cx="782" cy="381" r="5" fill="#e74c3c"/>
+      <text x="798" y="387" fill="#dcecff">Aluguel</text>
+      <circle cx="782" cy="429" r="5" fill="#3498db"/>
+      <text x="798" y="435" fill="#dcecff">Alimentação</text>
+    </g>
+    <g font-size="17" font-weight="600" text-anchor="end">
+      <text x="1010" y="339" fill="#8df2b5">+ 3.000,00</text>
+      <text x="1010" y="387" fill="#e74c3c">− 1.200,00</text>
+      <text x="1010" y="435" fill="#e74c3c">− 350,50</text>
+    </g>
+
+    <!-- Aluguel 77.4% / Alimentação 22.6% (circumference ≈ 289) -->
+    <g transform="rotate(-90 1090 384)" fill="none" stroke-width="16">
+      <circle cx="1090" cy="384" r="46" stroke="#e74c3c" stroke-dasharray="221 68"/>
+      <circle cx="1090" cy="384" r="46" stroke="#3498db" stroke-dasharray="62 227" stroke-dashoffset="-224"/>
+    </g>
+  </g>
+</svg>
