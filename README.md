@@ -23,10 +23,12 @@ The user interface was designed with a dark theme and Glassmorphism elements (tr
 
 ### Back-end
 
-- **Spring Boot** (Web, Data JPA)
+- **Java 25**
+- **Spring Boot 4** (Web MVC, Data JPA, Validation)
 - **MySQL** (Production/development database)
-- **H2 Database** (Initially used for in-memory testing)
+- **H2 Database** (In-memory database used by the automated tests)
 - **Maven** (Dependency management)
+- **JUnit 6 & Mockito** (Unit tests)
 
 ### Front-end
 - **HTML5 & CSS3** (Responsive design and Glassmorphism)
@@ -36,11 +38,11 @@ The user interface was designed with a dark theme and Glassmorphism elements (tr
 ## ⚙️ How to Run the Project Locally
 
 ### Prerequisites
-- Java JDK (25)
+- Java JDK 25
 - MySQL Server running locally
 - *Live Server* extension (or similar) in your code editor.
 
-### Database Configuration (MySQL)
+### 1. Database Configuration (MySQL)
 Run the following script in your MySQL client to create the database and table:
 ```sql
 CREATE DATABASE controle_financeiro;
@@ -56,9 +58,41 @@ CREATE TABLE transacoes (
 );
 ```
 
+### 2. Configure the API credentials
+Copy the example config file:
+```bash
+cp api/src/main/resources/application.properties.example api/src/main/resources/application.properties
+```
+The copied file reads the MySQL password from the `DB_PASSWORD` environment variable. Set it before starting the API:
+```bash
+# Linux / macOS / Git Bash
+export DB_PASSWORD=your_mysql_password
+
+# Windows PowerShell
+$env:DB_PASSWORD="your_mysql_password"
+```
+Or replace `${DB_PASSWORD}` in your local `application.properties` with your password. This file is in `.gitignore`, so it will not be committed.
+
+### 3. Run the API
+```bash
+cd api
+./mvnw spring-boot:run      # On Windows: mvnw.cmd spring-boot:run
+```
+The API will be available at `http://localhost:8080/api/transacoes`.
+
+### 4. Open the front-end
+Open `api/frontend/index.html` with the **Live Server** extension (right-click → *Open with Live Server*). The page talks to the API on port 8080.
+
+### Running the tests
+```bash
+cd api
+./mvnw test
+```
+The tests use an in-memory H2 database, so they don't need MySQL or `DB_PASSWORD`.
+
 ## Screenshots
 
-<img width="1919" height="995" alt="Captura de tela 2026-03-12 234642" src="https://github.com/user-attachments/assets/3a0ab304-0935-422b-9dad-7dd1bffed34c" />
+<img width="1919" height="995" alt="Dashboard on desktop" src="https://github.com/user-attachments/assets/3a0ab304-0935-422b-9dad-7dd1bffed34c" />
 
-![WhatsApp Image 2026-03-13 at 07 57 44](https://github.com/user-attachments/assets/627cb84c-1db2-4721-8216-c53473fd85f6)
+![Dashboard on mobile](https://github.com/user-attachments/assets/627cb84c-1db2-4721-8216-c53473fd85f6)
 
